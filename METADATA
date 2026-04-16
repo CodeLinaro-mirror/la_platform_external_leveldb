@@ -8,11 +8,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/google/leveldb/"
   }
-  url {
-    type: GIT
-    value: "https://github.com/google/leveldb"
+  identifier {
+    type: "Git"
+    value: "https://github.com/google/leveldb.git"
+    version: "99b3c03b3284f5886f9ef9a4ef703d57373e61be"
+    closest_version: "1.23"
   }
-  version: "1.23"
   last_upgrade_date { year: 2022 month: 7 day: 18 }
   license_type: NOTICE
 }
